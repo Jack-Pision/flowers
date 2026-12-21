@@ -1,6 +1,6 @@
 # Evening lilies
 
-The home page is a gallery of two animated floral artworks. Select either artwork to open it full screen; the grid icon returns to the gallery.
+The home page is a gallery of two animated floral artworks. Select either artwork to open it, use **Back to gallery** to return, or use the other artwork's name to switch directly between them.
 
 [Afterglow](./afterglow.html) is a Three.js still life of lilies in a tapered paper bouquet wrap beneath a blue-hour sky with peach clouds. A layered breeze moves the stems, flower heads, petal tips and loose ribbon ends, while softly fading particles drift through a gentle horizon glow. Motion stops for the reduced-motion accessibility preference and while the page is hidden. It uses pixel size 02 and fits the artwork to the screen. The Three.js module is included locally under its MIT license.
 

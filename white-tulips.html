@@ -13,17 +13,17 @@
       * { box-sizing: border-box; }
       html, body { margin: 0; width: 100%; min-height: 100%; background: #050505; }
       main {
-        width: 100%; height: 100vh; height: 100dvh;
-        display: grid; place-items: center; overflow: hidden;
+        width: 100%; flex: 1 1 auto; min-height: 0;
+        display: flex; align-items: center; justify-content: center; overflow: hidden;
       }
       .artwork {
         position: relative;
         overflow: hidden;
         background: #344a13;
         aspect-ratio: 2 / 3;
-        width: min(100vw, 66.6667vh);
-        width: min(100vw, 66.6667dvh);
-        max-height: 100%;
+        height: min(100%, 150vw);
+        width: auto;
+        max-width: 100%;
       }
       img, canvas {
         display: block;
@@ -34,10 +34,17 @@
       [hidden] { display: none !important; }
     </style>
   </head>
-  <body>
-    <a class="gallery-home" href="./index.html" aria-label="Back to gallery" title="Back to gallery">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-    </a>
+  <body class="art-view">
+    <nav class="art-toolbar" aria-label="Artwork navigation">
+      <a class="art-nav-link" href="./index.html" aria-label="Back to gallery">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg>
+        <span class="long-label">Back to gallery</span><span class="short-label">Gallery</span>
+      </a>
+      <a class="art-nav-link" href="./afterglow.html" aria-label="View Afterglow">
+        <span>Afterglow</span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+      </a>
+    </nav>
     <main>
       <div class="artwork">
         <img id="still-art" src="./assets/white-tulips.png" width="368" height="552" alt="Seven white tulips with dark green leaves in a softly textured green field, rendered as pixel art." />
