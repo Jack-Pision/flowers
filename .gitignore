@@ -1,0 +1,12 @@
+.agents/
+.aws/
+.codex/
+.vercel/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store

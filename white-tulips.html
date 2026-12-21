@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="An original pixel-art study of seven white tulips in a green field." />
+    <title>White Tulips</title>
+    <link rel="stylesheet" href="./gallery-control.css" />
+    <script>if (window.self !== window.top) document.documentElement.classList.add('embedded');</script>
+    <style>
+      :root { color-scheme: dark; background: #050505; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; width: 100%; min-height: 100%; background: #050505; }
+      main {
+        width: 100%; height: 100vh; height: 100dvh;
+        display: grid; place-items: center; overflow: hidden;
+      }
+      .artwork {
+        position: relative;
+        overflow: hidden;
+        background: #344a13;
+        aspect-ratio: 2 / 3;
+        width: min(100vw, 66.6667vh);
+        width: min(100vw, 66.6667dvh);
+        max-height: 100%;
+      }
+      img, canvas {
+        display: block;
+        position: absolute; inset: 0;
+        width: 100%; height: 100%;
+        image-rendering: pixelated;
+      }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <a class="gallery-home" href="./index.html" aria-label="Back to gallery" title="Back to gallery">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </a>
+    <main>
+      <div class="artwork">
+        <img id="still-art" src="./assets/white-tulips.png" width="368" height="552" alt="Seven white tulips with dark green leaves in a softly textured green field, rendered as pixel art." />
+        <canvas id="tulip-art" width="368" height="552" role="img" aria-label="Seven white tulips swaying gently in a green field, rendered as pixel art." hidden></canvas>
+      </div>
+    </main>
+    <script src="./src/white-tulips.js" defer></script>
+  </body>
+</html>

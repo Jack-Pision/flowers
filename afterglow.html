@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="A pixel-painted lily bouquet beneath a blue-hour sky." />
+    <title>Afterglow — Lilies at Dusk</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./gallery-control.css" />
+    <script>if (window.self !== window.top) document.documentElement.classList.add('embedded');</script>
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three.module.js" } }
+    </script>
+  </head>
+  <body>
+    <a class="gallery-home" href="./index.html" aria-label="Back to gallery" title="Back to gallery">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </a>
+    <main class="page" aria-label="Pixel art bouquet of lilies beneath a blue-hour sky">
+      <div class="art-frame">
+        <div class="scene" id="scene"></div>
+      </div>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090707" />
+    <meta name="description" content="A bouquet of amber lilies against a pixel-painted golden sunset." />
+    <title>Nocturne — Lilies at Sunset</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./nocturne.css" />
+  </head>
+  <body>
+    <main class="nocturne-page">
+      <header class="night-header">
+        <a href="./index.html" class="back-link">← EVENING LILIES</a>
+        <span class="edition">SUNSET STUDY&nbsp; / &nbsp;NO. 02</span>
+      </header>
+      <section class="artwork" aria-label="A bouquet of amber lilies against a golden sunset">
+        <div class="night-scene" id="night-scene"></div>
+        <div class="scene-label"><span>EVENING LILIES</span><span>AMBER LIGHT&nbsp; · &nbsp;GOLDEN HOUR</span></div>
+      </section>
+      <footer class="night-controls">
+        <div class="title-block">
+          <p class="eyebrow">A GARDEN IN THE LAST LIGHT</p>
+          <h1>Nocturne</h1>
+        </div>
+        <label class="pixel-control" for="pixel-size">
+          <span class="control-label">PIXEL SIZE</span>
+          <input id="pixel-size" type="range" min="1" max="4" value="1" aria-label="Pixel size" />
+          <span class="pixel-value" id="pixel-value">01</span>
+        </label>
+        <span class="photo-credit">ORIGINAL BOTANICAL STUDY</span>
+      </footer>
+    </main>
+    <script type="module" src="./src/nocturne.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="992" viewBox="0 0 735 496">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#251608"/><stop offset=".48" stop-color="#0d0907"/><stop offset="1" stop-color="#040405"/></radialGradient>
+ <linearGradient id="p" x1=".5" y1="1" x2=".45" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#3b1b09"/><stop offset=".18" stop-color="#82400e"/><stop offset=".54" stop-color="#bf711d"/><stop offset=".86" stop-color="#e4a23e"/><stop offset="1" stop-color="#9a571c"/></linearGradient>
+ <linearGradient id="p2" x1=".4" y1="1" x2=".55" y2="0"><stop stop-color="#341a09"/><stop offset=".3" stop-color="#86410e"/><stop offset=".73" stop-color="#d88a29"/><stop offset="1" stop-color="#e2a13f"/></linearGradient>
+ <linearGradient id="darkpetal" x1=".4" y1="1" x2=".5" y2="0"><stop stop-color="#110b09"/><stop offset=".45" stop-color="#3b1e0d"/><stop offset=".85" stop-color="#6c3914"/><stop offset="1" stop-color="#3a200f"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#73531e"/><stop offset=".32" stop-color="#4c3918"/><stop offset=".65" stop-color="#211c0e"/><stop offset="1" stop-color="#080a07"/></linearGradient>
+ <linearGradient id="bud" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#21170b"/><stop offset=".24" stop-color="#8e5a1e"/><stop offset=".5" stop-color="#b17629"/><stop offset=".67" stop-color="#513510"/><stop offset="1" stop-color="#17140b"/></linearGradient>
+ <radialGradient id="heart"><stop stop-color="#e7a74c"/><stop offset=".48" stop-color="#aa5d19"/><stop offset="1" stop-color="#37200d"/></radialGradient>
+ <path id="blade" d="M0 0 C-10 -25 -8 -67 4 -112 C13 -74 16 -31 0 0Z"/>
+ <g id="closedbud"><path d="M0 0 C-11 -13 -9 -44 0 -75 C12 -55 13 -22 0 0Z" fill="url(#bud)" stroke="#523614" stroke-width=".9"/><path d="M0 -4 C-4 -25 -2 -55 0 -70 M1 -6 C5 -27 5 -52 1 -70" fill="none" stroke="#dfa545" opacity=".29" stroke-width="1"/></g>
+ <g id="tepal"><path d="M0 9 C-14 -5 -25 -38 -21 -80 C-19 -108 -11 -131 1 -138 C13 -129 23 -105 24 -79 C26 -45 15 -10 0 9Z" fill="url(#p)" stroke="#b87327" stroke-opacity=".5" stroke-width="1"/><path d="M0 2 C-2 -32 -3 -89 1 -134" fill="none" stroke="#f8bf60" stroke-opacity=".27" stroke-width="1.1"/><path d="M-3 -4 C-12 -38 -16 -81 -12 -111 M4 -3 C13 -39 17 -79 13 -112 M-1 -13 C-7 -45 -9 -81 -7 -119 M2 -12 C8 -46 10 -82 8 -119" fill="none" stroke="#ffcf76" stroke-opacity=".17" stroke-width=".8"/></g>
+ <g id="tepalShadow"><path d="M0 8 C-13 -8 -22 -45 -19 -83 C-17 -109 -9 -130 1 -138 C12 -129 22 -107 22 -78 C23 -42 14 -11 0 8Z" fill="url(#darkpetal)" stroke="#774213" stroke-opacity=".35"/><path d="M0 0 C-2 -42 -3 -94 1 -132" fill="none" stroke="#ca812b" stroke-opacity=".22"/></g>
+ <g id="stamens" fill="none" stroke-linecap="round"><path d="M-2 6 Q-28 -18 -33 -56 M-1 6 Q-16 -23 -15 -63 M2 7 Q4 -23 5 -69 M3 7 Q22 -24 25 -58 M4 8 Q30 -14 42 -44 M-3 9 Q-38 -6 -48 -35" stroke="#d8a04b" stroke-width="2.2"/><g fill="#46210c" stroke="#bb772e" stroke-width=".7"><ellipse cx="-33" cy="-58" rx="3.7" ry="7" transform="rotate(-22 -33 -58)"/><ellipse cx="-15" cy="-65" rx="3.5" ry="7" transform="rotate(-9 -15 -65)"/><ellipse cx="5" cy="-71" rx="3.5" ry="7" transform="rotate(5 5 -71)"/><ellipse cx="25" cy="-60" rx="3.5" ry="7" transform="rotate(23 25 -60)"/><ellipse cx="43" cy="-46" rx="3.5" ry="7" transform="rotate(34 43 -46)"/><ellipse cx="-49" cy="-37" rx="3.5" ry="7" transform="rotate(-37 -49 -37)"/></g><path d="M0 7 Q-2 -12 2 -49" stroke="#caa05d" stroke-width="2"/><circle cx="2" cy="-50" r="3.5" fill="#967443" stroke="none"/></g>
+ <g id="flower"><use href="#tepal" transform="rotate(-63) scale(.93 .95)"/><use href="#tepal" transform="rotate(55) scale(1.02 1)"/><use href="#tepal" transform="rotate(0) scale(.93 1)"/><use href="#tepal" transform="rotate(-122) scale(1 .89)"/><use href="#tepal" transform="rotate(118) scale(1.05 .91)"/><use href="#tepal" transform="rotate(177) scale(.85 .8)"/><ellipse cy="4" rx="27" ry="17" fill="url(#heart)"/><use href="#stamens"/></g>
+ <g id="shadowFlower"><use href="#tepalShadow" transform="rotate(-63)"/><use href="#tepalShadow" transform="rotate(58)"/><use href="#tepalShadow"/><use href="#tepalShadow" transform="rotate(-123)"/><use href="#tepalShadow" transform="rotate(120)"/><use href="#tepalShadow" transform="rotate(180)"/><ellipse cy="4" rx="24" ry="16" fill="#170e09"/><use href="#stamens" opacity=".27"/></g>
+ <g id="foregroundFlower">
+  <!-- Each silhouette is drawn separately to create a side-facing trumpet. -->
+  <path d="M-5 4 C-32 -10 -54 -45 -49 -80 C-47 -105 -37 -128 -20 -130 C-34 -112 -30 -91 -23 -78 C-7 -52 7 -24 8 -2Z" fill="url(#p)" stroke="#d48e32" stroke-opacity=".55"/>
+  <path d="M0 1 C-9 -27 -8 -66 6 -94 C19 -123 40 -131 48 -126 C34 -114 31 -95 29 -76 C25 -42 20 -17 10 4Z" fill="url(#p2)" stroke="#c77f2a" stroke-opacity=".45"/>
+  <path d="M5 4 C25 -17 64 -31 99 -23 C121 -18 143 -7 150 4 C132 0 116 5 98 10 C57 19 23 19 5 13Z" fill="url(#p2)" stroke="#d39038" stroke-opacity=".5"/>
+  <path d="M4 10 C28 16 59 31 73 55 C81 68 79 86 72 96 C71 78 60 67 45 63 C23 58 6 38 -3 18Z" fill="url(#p)" stroke="#a96320" stroke-opacity=".6"/>
+  <path d="M-3 11 C-7 30 -16 60 -31 74 C-45 86 -64 88 -74 82 C-55 76 -48 64 -46 50 C-42 28 -26 13 -9 5Z" fill="url(#p2)" stroke="#9c5c20" stroke-opacity=".6"/>
+  <path d="M-8 4 C-30 -9 -59 -21 -86 -18 C-107 -16 -121 -6 -127 4 C-114 1 -101 7 -87 11 C-58 21 -27 22 -7 13Z" fill="url(#p)" stroke="#bd7827" stroke-opacity=".5"/>
+  <path d="M-9 2 C7 -6 27 -5 38 5 C23 14 8 20 -5 17 C-15 15 -18 9 -9 2Z" fill="url(#heart)"/>
+  <g fill="none" stroke="#ffca72" stroke-opacity=".28" stroke-width="1"><path d="M-1 5 Q-32 -56 -23 -121 M4 4 Q16 -61 43 -121 M9 7 Q77 -14 141 4 M7 12 Q56 36 72 88 M-4 11 Q-29 60 -69 81 M-7 7 Q-70 -10 -120 4"/><path d="M-6 5 Q-42 -57 -33 -111 M1 0 Q5 -60 26 -110 M14 7 Q79 -20 126 -6 M13 11 Q65 8 125 7 M6 16 Q44 40 62 66 M-7 14 Q-35 64 -57 72 M-12 7 Q-69 -17 -101 -11"/></g>
+  <g transform="translate(1 7) rotate(20) scale(.8 .86)"><use href="#stamens"/></g>
+ </g>
+</defs>
+<path fill="url(#bg)" d="M0 0h735v496H0z"/>
+<!-- Stems and tangled shadow foliage. -->
+<g fill="none" stroke-linecap="round">
+ <g stroke="#292213" stroke-width="3"><path d="M44 496 Q28 294 18 109 M91 496 Q72 269 65 147 M101 496 Q139 320 162 221 M145 496 Q212 322 274 151 M189 496 Q229 304 314 35 M283 496 Q301 246 379 6 M379 496 Q460 277 533 34 M523 496 Q563 260 626 29 M670 496 Q640 262 707 71"/></g>
+ <g stroke="#503116" stroke-width="1.4"><path d="M13 496 Q70 362 17 126 M89 496 Q115 315 65 157 M110 496 Q142 303 159 216 M182 496 Q240 265 289 90 M244 496 Q300 212 313 23 M405 496 Q459 228 547 43 M608 496 Q654 252 704 91"/></g>
+</g>
+<g fill="url(#leaf)" stroke="#5b411d" stroke-opacity=".35" stroke-width=".8">
+ <use href="#blade" transform="translate(36 344) rotate(-38) scale(.8 1.1)"/><use href="#blade" transform="translate(56 292) rotate(32) scale(.7 1)"/><use href="#blade" transform="translate(84 411) rotate(-55) scale(.8 1.3)"/><use href="#blade" transform="translate(103 313) rotate(45) scale(.7 1.1)"/><use href="#blade" transform="translate(139 400) rotate(44) scale(.8 1.3)"/><use href="#blade" transform="translate(135 301) rotate(-35) scale(.8 1.15)"/><use href="#blade" transform="translate(192 367) rotate(-48) scale(.75 1.2)"/><use href="#blade" transform="translate(224 289) rotate(43) scale(.7 1.1)"/><use href="#blade" transform="translate(233 206) rotate(-43) scale(.65 1)"/><use href="#blade" transform="translate(268 160) rotate(-29) scale(.6 1.1)"/><use href="#blade" transform="translate(305 117) rotate(-36) scale(.62 1)"/><use href="#blade" transform="translate(346 126) rotate(25) scale(.63 1.1)"/><use href="#blade" transform="translate(402 98) rotate(36) scale(.7 1)"/><use href="#blade" transform="translate(446 220) rotate(-43) scale(.7 1.2)"/><use href="#blade" transform="translate(510 229) rotate(41) scale(.75 1.2)"/><use href="#blade" transform="translate(560 311) rotate(-42) scale(.9 1.3)"/><use href="#blade" transform="translate(633 307) rotate(33) scale(.8 1.1)"/><use href="#blade" transform="translate(699 375) rotate(-32) scale(.9 1.3)"/>
+</g>
+<!-- A fan of unopened buds, some rim-lit, others disappearing into the dark. -->
+<g><use href="#closedbud" transform="translate(18 130) rotate(-5) scale(.83 .9)"/><use href="#closedbud" transform="translate(60 181) rotate(10) scale(.9 1)"/><use href="#closedbud" transform="translate(112 230) rotate(-12) scale(.55 .82)"/><use href="#closedbud" transform="translate(155 222) rotate(30) scale(.85 1.13)"/><use href="#closedbud" transform="translate(277 105) rotate(-35) scale(.7 .92)"/><use href="#closedbud" transform="translate(312 49) rotate(-33) scale(.68 .95)"/><use href="#closedbud" transform="translate(377 72) rotate(9) scale(.62 .98)"/><use href="#closedbud" transform="translate(415 102) rotate(42) scale(.8 1.12)"/><use href="#closedbud" transform="translate(550 85) rotate(-46) scale(.7 .97)"/><use href="#closedbud" transform="translate(623 72) rotate(-14) scale(.52 .94)"/><use href="#closedbud" transform="translate(703 103) rotate(27) scale(.58 .85)"/></g>
+<!-- Distant lilies sit in shadow. -->
+<use href="#shadowFlower" transform="translate(623 183) rotate(18) scale(.82 .73)"/>
+<use href="#shadowFlower" transform="translate(714 126) rotate(-22) scale(.65 .59)"/>
+<use href="#shadowFlower" transform="translate(706 268) rotate(34) scale(.68 .7)"/>
+<!-- Three individual faces in the light, arranged like the reference. -->
+<use href="#flower" transform="translate(314 183) rotate(-35) scale(.73 .67)"/>
+<use href="#flower" transform="translate(419 171) rotate(28) scale(.64 .61)"/>
+<use href="#foregroundFlower" transform="translate(245 361) rotate(-12) scale(.95 .82)"/>
+<!-- Foreground leaves and fine stems interrupt the silhouette naturally. -->
+<g fill="url(#leaf)" opacity=".85"><use href="#blade" transform="translate(43 496) rotate(-54) scale(.9 1.2)"/><use href="#blade" transform="translate(88 496) rotate(46) scale(1 1.4)"/><use href="#blade" transform="translate(141 496) rotate(-32) scale(.85 1.1)"/><use href="#blade" transform="translate(499 496) rotate(37) scale(1 1.4)"/><use href="#blade" transform="translate(585 496) rotate(-37) scale(.9 1.5)"/><use href="#blade" transform="translate(703 496) rotate(42) scale(.9 1.25)"/></g>
+<g fill="none" stroke="#b77a2a" stroke-opacity=".21" stroke-width="1"><path d="M125 493 Q159 359 209 302 M85 488 Q87 358 42 281 M474 496 Q518 345 579 275 M608 490 Q658 353 702 328"/></g>
+</svg>
